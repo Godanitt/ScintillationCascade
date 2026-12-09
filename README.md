@@ -132,8 +132,9 @@ y qué formas tiene el espectro). Ver [models/README.md](models/README.md) para 
   del Ar) frente a la predicción con los Garfield de `data/ArCF4/secondary/comparations/`. Los
   datasets, condiciones y el factor de escala de Brunbauer están en
   [data/experimental/ArCF4.toml](data/experimental/ArCF4.toml).
-- `compare kinetic`: lee los ROOT de `../ScintillationKinetic/output/predictions/ArCF4/secondary/`
-  (genéralos allí con `python run.py predict`, o pasa `--kinetic CARPETA`) y los compara con la
+- `compare kinetic`: lee los ROOT de `../ScintillationKinetic/output/predictions/ArCF4/v1/secondary/`
+  (genéralos allí con `python run.py predict --model ArCF4/v1`; otra versión con
+  `--kinetic-model ArCF4/v2`, otra carpeta con `--kinetic CARPETA`) y los compara con la
   cascada para los mismos ficheros: rendimientos UV/visible/IR y espectros 200–800 nm.
 
 ## Tests

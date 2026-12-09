@@ -88,20 +88,22 @@ def experimental(model, output=None):
     return folder, simulations, points
 
 
-def kinetic_files(model, kinetic_dir=KINETIC):
-    root = Path(kinetic_dir) / _mixture(model) / "secondary"
+def kinetic_files(model, kinetic_dir=KINETIC, kinetic_model=None):
+    """Prediction ROOTs of ScintillationKinetic: <kinetic_dir>/<kinetic model>/secondary/<series>/*.root."""
+    kinetic_model = kinetic_model or f"{_mixture(model)}/v1"
+    root = Path(kinetic_dir) / kinetic_model / "secondary"
     if not root.exists():
         raise FileNotFoundError(
             f"No kinetic predictions in {root}. Generate them in ScintillationKinetic "
-            "(python run.py predict) or pass --kinetic DIR.")
+            f"(python run.py predict --model {kinetic_model}) or pass --kinetic DIR / --kinetic-model NAME.")
     return sorted(root.glob("*/*.root"))
 
 
-def kinetic(model, output=None, kinetic_dir=KINETIC):
+def kinetic(model, output=None, kinetic_dir=KINETIC, kinetic_model=None):
     """Cascade vs kinetic model, for every Garfield file both have predicted."""
     model = load_model(model)
     rows, spectra = [], {}
-    for path in kinetic_files(model, kinetic_dir):
+    for path in kinetic_files(model, kinetic_dir, kinetic_model):
         series = path.parent.name
         match = SERIES_RE.match(series)
         source = mixture_dir(model) / "secondary" / series / path.name

@@ -5,7 +5,7 @@
   python run.py predict DIR [DIR ...]        every .root/.txt inside (default: data/<mixture>/)
   python run.py figures                      yield vs concentration and spectra (secondary, primary)
   python run.py compare experimental         measured yields vs predictions
-  python run.py compare kinetic              cascade vs kinetic model (ScintillationKinetic outputs)
+  python run.py compare kinetic              cascade vs kinetic model (ScintillationKinetic, --kinetic-model)
   python run.py all                          predict + figures + compare
   python run.py models                       available models (models/<mixture>/<version>)
 
@@ -43,7 +43,7 @@ def run_compare(args):
         print(f"experimental comparation -> {folder}")
     if args.what in ("kinetic", "all"):
         try:
-            folder, _ = compare.kinetic(model, kinetic_dir=args.kinetic)
+            folder, _ = compare.kinetic(model, kinetic_dir=args.kinetic, kinetic_model=args.kinetic_model)
             print(f"kinetic comparation -> {folder}")
         except FileNotFoundError as error:
             if args.what == "kinetic":
@@ -83,12 +83,14 @@ def main():
     comparation = commands.add_parser("compare", parents=[common], help="comparations with experiments / the kinetic model")
     comparation.add_argument("what", choices=["experimental", "kinetic", "all"])
     comparation.add_argument("--kinetic", default=KINETIC, help="ScintillationKinetic output/predictions folder")
+    comparation.add_argument("--kinetic-model", help="kinetic model to compare with (default <mixture>/v1)")
     comparation.set_defaults(func=run_compare)
 
     everything = commands.add_parser("all", parents=[common], help="predict + figures + compare")
     everything.add_argument("--output", default=None)
     everything.add_argument("--points", type=int, default=200)
     everything.add_argument("--kinetic", default=KINETIC)
+    everything.add_argument("--kinetic-model")
     everything.set_defaults(func=run_all)
 
     commands.add_parser("models", help="list models").set_defaults(func=run_models)
