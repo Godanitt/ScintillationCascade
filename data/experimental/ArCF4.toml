@@ -1,0 +1,58 @@
+# Ar/CF4 measured secondary-scintillation yields (photons per avalanche electron) and how to
+# compare them with predictions. Files: x = CF4 %, y = yield, yerr = reported uncertainty.
+# `window` is a window name of the model (model.toml [windows]).
+# Predictions: the Garfield files of data/ArCF4/secondary/comparations/, matched to each
+# condition by pressure and gap.
+
+# Brunbauer points are relative; this factor keeps the established absolute scale.
+[scales]
+brunbauer = 3.9494546220410993
+
+[conditions.gem_1bar]
+label = "GEM, 1 bar"
+pressure_bar = 1.0
+gap_mm = 0.05
+marker = "o"
+color = "#2a78d6"
+
+[conditions.thgem_1bar]
+label = "THGEM, 1 bar"
+pressure_bar = 1.0
+gap_mm = 0.57
+marker = "s"
+color = "#eb6834"
+
+[conditions.thgem_50mbar]
+label = "THGEM, 0.05 bar"
+pressure_bar = 0.05
+gap_mm = 0.57
+marker = "^"
+color = "#1baf7a"
+
+[channels.visible]
+title = "Ar/CF4 visible scintillation"
+ylabel = "Visible yield, 400–800 nm [ph/e$^{-}$]"
+window = "VIS_400-800nm"
+datasets = [
+    { file = "secondary/secondary_comparison_01.csv", condition = "gem_1bar", label = "Fraga, GEM 1 bar" },
+    { file = "secondary/secondary_comparison_02.csv", condition = "thgem_1bar", label = "Brunbauer, THGEM 1 bar", scale = "brunbauer" },
+    { file = "secondary/secondary_comparison_03.csv", condition = "thgem_50mbar", label = "Brunbauer, THGEM 0.05 bar", scale = "brunbauer" },
+]
+
+[channels.uv]
+title = "Ar/CF4 UV scintillation"
+ylabel = "UV yield, 200–400 nm [ph/e$^{-}$]"
+window = "UV_200-400nm"
+datasets = [
+    { file = "secondary/secondary_comparison_07.csv", condition = "gem_1bar", label = "ArCF4 UV, GEM 1 bar" },
+]
+
+[channels.ir]
+title = "Ar/CF4 IR line yield"
+ylabel = "Ar IR yield, 696/727/750/763/772 nm [ph/e$^{-}$]"
+window = "IR_lines"
+datasets = [
+    { file = "secondary/secondary_comparison_09.csv", condition = "gem_1bar", label = "Fraga, GEM 1 bar" },
+    { file = "secondary/secondary_comparison_10.csv", condition = "thgem_1bar", label = "Brunbauer, THGEM 1 bar", scale = "brunbauer" },
+    { file = "secondary/secondary_comparison_11.csv", condition = "thgem_50mbar", label = "Brunbauer, THGEM 0.05 bar", scale = "brunbauer" },
+]

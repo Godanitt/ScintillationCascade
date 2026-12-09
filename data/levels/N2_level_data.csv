@@ -1,0 +1,141 @@
+level,gas,state_name,type,energy_eV,n_collisions
+0,"N2"," ELASTIC ANISOTROPIC          NITROGEN            ","elastic",0,0
+1,"N2"," IONISATION N2+ X2SIGMA VIB=0     ELOSS=  15.581  ","ionisation",15.5810003281,0
+2,"N2"," IONISATION N2+ X2SIGMA VIB>0     ELOSS=  15.855  ","ionisation",15.8549995422,0
+3,"N2"," IONISATION N2+ A2PI    VIB=0     ELOSS=  16.699  ","ionisation",16.6989994049,0
+4,"N2"," IONISATION N2+ A2PI    VIB=1     ELOSS=  16.935  ","ionisation",16.9349994659,0
+5,"N2"," IONISATION N2+ A2PI    VIB>1     ELOSS=  17.171  ","ionisation",17.170999527,0
+6,"N2"," IONISATION N2+ B2SIGMA           ELOSS=  18.751  ","ionisation",18.7509994507,0
+7,"N2"," IONISATION N2+ C2SIGMA           ELOSS=  23.591  ","ionisation",23.5909996033,0
+8,"N2"," DISSOC ION (N+,N)                ELOSS=  24.294  ","ionisation",24.2940006256,0
+9,"N2"," DISSOC ION (N+,N*)               ELOSS=  24.4    ","ionisation",24.3999996185,0
+10,"N2"," DISSOC ION (N+*,N)               ELOSS=  35.7    ","ionisation",35.7000007629,0
+11,"N2"," DISSOC ION (N++,N) AND (N+,N+)   ELOSS=  38.8    ","ionisation",38.7999992371,0
+12,"N2"," ATTACHMENT                                       ","attachment",0,0
+13,"N2"," ROTATION  2-0                    ELOSS=  -0.00148","superelastic",-0.00148008,0
+14,"N2"," ROTATION  3-1                    ELOSS=  -0.00247","superelastic",-0.0024668,0
+15,"N2"," ROTATION  4-2                    ELOSS=  -0.00345","superelastic",-0.00345352,0
+16,"N2"," ROTATION  5-3                    ELOSS=  -0.00444","superelastic",-0.00444024,0
+17,"N2"," ROTATION  6-4                    ELOSS=  -0.00543","superelastic",-0.00542696,0
+18,"N2"," ROTATION  7-5                    ELOSS=  -0.00641","superelastic",-0.00641368,0
+19,"N2"," ROTATION  8-6                    ELOSS=  -0.00740","superelastic",-0.0074004,0
+20,"N2"," ROTATION  9-7                    ELOSS=  -0.00839","superelastic",-0.00838712,0
+21,"N2"," ROTATION 10-8                    ELOSS=  -0.00937","superelastic",-0.00937384,0
+22,"N2"," ROTATION 11-9                    ELOSS=  -0.0104 ","superelastic",-0.01036056,0
+23,"N2"," ROTATION 12-10                   ELOSS=  -0.0113 ","superelastic",-0.01134728,0
+24,"N2"," ROTATION 13-11                   ELOSS=  -0.0123 ","superelastic",-0.012334,0
+25,"N2"," ROTATION 14-12                   ELOSS=  -0.0133 ","superelastic",-0.01332072,0
+26,"N2"," ROTATION 15-13                   ELOSS=  -0.0143 ","superelastic",-0.01430744,0
+27,"N2"," ROTATION 16-14                   ELOSS=  -0.0153 ","superelastic",-0.01529416,0
+28,"N2"," ROTATION 17-15                   ELOSS=  -0.0163 ","superelastic",-0.01628088,0
+29,"N2"," ROTATION 18-16                   ELOSS=  -0.0173 ","superelastic",-0.0172676,0
+30,"N2"," ROTATION 19-17                   ELOSS=  -0.0183 ","superelastic",-0.01825432,0
+31,"N2"," ROTATION 20-18                   ELOSS=  -0.0192 ","superelastic",-0.01924104,0
+32,"N2"," ROTATION 21-19                   ELOSS=  -0.0202 ","superelastic",-0.02022776,0
+33,"N2"," ROTATION 22-20                   ELOSS=  -0.0212 ","superelastic",-0.02121448,0
+34,"N2"," ROTATION 23-21                   ELOSS=  -0.0222 ","superelastic",-0.0222012,0
+35,"N2"," ROTATION 24-22                   ELOSS=  -0.0232 ","superelastic",-0.02318792,0
+36,"N2"," ROTATION 25-23                   ELOSS=  -0.0242 ","superelastic",-0.02417464,0
+37,"N2"," ROTATION 26-24                   ELOSS=  -0.0252 ","superelastic",-0.02516136,0
+38,"N2"," ROTATION 27-25                   ELOSS=  -0.0261 ","superelastic",-0.02614808,0
+39,"N2"," ROTATION 28-26                   ELOSS=  -0.0271 ","superelastic",-0.0271348,0
+40,"N2"," ROTATION 29-27                   ELOSS=  -0.0281 ","superelastic",-0.02812152,0
+41,"N2"," ROTATION 30-28                   ELOSS=  -0.0291 ","superelastic",-0.02910824,0
+42,"N2"," ROTATION 31-29                   ELOSS=  -0.0301 ","superelastic",-0.03009496,0
+43,"N2"," ROTATION 32-30                   ELOSS=  -0.0311 ","superelastic",-0.03108168,0
+44,"N2"," ROTATION 33-31                   ELOSS=  -0.0321 ","superelastic",-0.0320684,0
+45,"N2"," ROTATION 34-32                   ELOSS=  -0.0331 ","superelastic",-0.03305512,0
+46,"N2"," ROTATION 35-33                   ELOSS=  -0.0340 ","superelastic",-0.03404184,0
+47,"N2"," ROTATION 36-34                   ELOSS=  -0.0350 ","superelastic",-0.03502856,0
+48,"N2"," ROTATION 37-35                   ELOSS=  -0.0360 ","superelastic",-0.03601528,0
+49,"N2"," ROTATION 38-36                   ELOSS=  -0.0370 ","superelastic",-0.037002,0
+50,"N2"," ROTATION 39-37                   ELOSS=  -0.0380 ","superelastic",-0.03798872,0
+51,"N2"," ROTATION 0-2                     ELOSS=   0.00148","inelastic",0.00148008,0
+52,"N2"," ROTATION 1-3                     ELOSS=   0.00247","inelastic",0.0024668,0
+53,"N2"," ROTATION 2-4                     ELOSS=   0.00345","inelastic",0.00345352,0
+54,"N2"," ROTATION 3-5                     ELOSS=   0.00444","inelastic",0.00444024,0
+55,"N2"," ROTATION 4-6                     ELOSS=   0.00543","inelastic",0.00542696,0
+56,"N2"," ROTATION 5-7                     ELOSS=   0.00641","inelastic",0.00641368,0
+57,"N2"," ROTATION 6-8                     ELOSS=   0.00740","inelastic",0.0074004,0
+58,"N2"," ROTATION 7-9                     ELOSS=   0.00839","inelastic",0.00838712,0
+59,"N2"," ROTATION 8-10                    ELOSS=   0.00937","inelastic",0.00937384,0
+60,"N2"," ROTATION 9-11                    ELOSS=   0.0104 ","inelastic",0.01036056,0
+61,"N2"," ROTATION 10-12                   ELOSS=   0.0113 ","inelastic",0.01134728,0
+62,"N2"," ROTATION 11-13                   ELOSS=   0.0123 ","inelastic",0.012334,0
+63,"N2"," ROTATION 12-14                   ELOSS=   0.0133 ","inelastic",0.01332072,0
+64,"N2"," ROTATION 13-15                   ELOSS=   0.0143 ","inelastic",0.01430744,0
+65,"N2"," ROTATION 14-16                   ELOSS=   0.0153 ","inelastic",0.01529416,0
+66,"N2"," ROTATION 15-17                   ELOSS=   0.0163 ","inelastic",0.01628088,0
+67,"N2"," ROTATION 16-18                   ELOSS=   0.0173 ","inelastic",0.0172676,0
+68,"N2"," ROTATION 17-19                   ELOSS=   0.0183 ","inelastic",0.01825432,0
+69,"N2"," ROTATION 18-20                   ELOSS=   0.0192 ","inelastic",0.01924104,0
+70,"N2"," ROTATION 19-21                   ELOSS=   0.0202 ","inelastic",0.02022776,0
+71,"N2"," ROTATION 20-22                   ELOSS=   0.0212 ","inelastic",0.02121448,0
+72,"N2"," ROTATION 21-23                   ELOSS=   0.0222 ","inelastic",0.0222012,0
+73,"N2"," ROTATION 22-24                   ELOSS=   0.0232 ","inelastic",0.02318792,0
+74,"N2"," ROTATION 23-25                   ELOSS=   0.0242 ","inelastic",0.02417464,0
+75,"N2"," ROTATION 24-26                   ELOSS=   0.0252 ","inelastic",0.02516136,0
+76,"N2"," ROTATION 25-27                   ELOSS=   0.0261 ","inelastic",0.02614808,0
+77,"N2"," ROTATION 26-28                   ELOSS=   0.0271 ","inelastic",0.0271348,0
+78,"N2"," ROTATION 27-29                   ELOSS=   0.0281 ","inelastic",0.02812152,0
+79,"N2"," ROTATION 28-30                   ELOSS=   0.0291 ","inelastic",0.02910824,0
+80,"N2"," ROTATION 29-31                   ELOSS=   0.0301 ","inelastic",0.03009496,0
+81,"N2"," ROTATION 30-32                   ELOSS=   0.0311 ","inelastic",0.03108168,0
+82,"N2"," ROTATION 31-33                   ELOSS=   0.0321 ","inelastic",0.0320684,0
+83,"N2"," ROTATION 32-34                   ELOSS=   0.0331 ","inelastic",0.03305512,0
+84,"N2"," ROTATION 33-35                   ELOSS=   0.0340 ","inelastic",0.03404184,0
+85,"N2"," ROTATION 34-36                   ELOSS=   0.0350 ","inelastic",0.03502856,0
+86,"N2"," ROTATION 35-37                   ELOSS=   0.0360 ","inelastic",0.03601528,0
+87,"N2"," ROTATION 36-38                   ELOSS=   0.0370 ","inelastic",0.037002,0
+88,"N2"," ROTATION 37-39                   ELOSS=   0.0380 ","inelastic",0.03798872,0
+89,"N2"," VIBRATION     V1                 ELOSS=  -0.2889 ","superelastic",-0.288899987936,0
+90,"N2"," VIBRATION     V1                 ELOSS=   0.2889 ","inelastic",0.288899987936,0
+91,"N2"," VIBRATION    2V1                 ELOSS=   0.5742 ","inelastic",0.574199974537,0
+92,"N2"," VIBRATION    3V1                 ELOSS=   0.8559 ","inelastic",0.855899989605,0
+93,"N2"," VIBRATION    4V1                 ELOSS=   1.1342 ","inelastic",1.13419997692,0
+94,"N2"," VIBRATION    5V1                 ELOSS=   1.4088 ","inelastic",1.40880000591,0
+95,"N2"," VIBRATION    6V1                 ELOSS=   1.6801 ","inelastic",1.68009996414,0
+96,"N2"," VIBRATION    7V1                 ELOSS=   1.9475 ","inelastic",1.94749999046,0
+97,"N2"," VIBRATION    8V1                 ELOSS=   2.2115 ","inelastic",2.21149992943,0
+98,"N2"," VIBRATION    9V1                 ELOSS=   2.4718 ","inelastic",2.47180008888,0
+99,"N2"," VIBRATION   10V1                 ELOSS=   2.7284 ","inelastic",2.72839999199,0
+100,"N2"," VIBRATION   11V1                 ELOSS=   2.9815 ","inelastic",2.98149991035,0
+101,"N2"," VIBRATION   12V1                 ELOSS=   3.2310 ","inelastic",3.23099994659,0
+102,"N2"," VIBRATION   13V1                 ELOSS=   3.4769 ","inelastic",3.47690010071,0
+103,"N2"," VIBRATION   14V1                 ELOSS=   3.7191 ","inelastic",3.71909999847,0
+104,"N2"," VIBRATION   15V1                 ELOSS=   3.9576 ","inelastic",3.95760011673,0
+105,"N2"," A3SIG     V=0-4                  ELOSS=   6.725  ","excitation",6.72499990463,0
+106,"N2"," A3SIG     V=5-9                  ELOSS=   7.360  ","excitation",7.36000013351,0
+107,"N2"," B 3PI     V=0-3                  ELOSS=   7.744  ","excitation",7.74399995804,0
+108,"N2"," W3DEL     V=0-5                  ELOSS=   8.050  ","excitation",8.05000019073,0
+109,"N2"," A3SIG     V=10-21                ELOSS=   8.217  ","excitation",8.21700000763,0
+110,"N2"," B 3PI     V=4-16                 ELOSS=   8.451  ","excitation",8.45100021362,0
+111,"N2"," W3DEL     V=6-10                 ELOSS=   8.729  ","excitation",8.72900009155,0
+112,"N2"," A 1PI     V=0-3                  ELOSS=   8.950  ","excitation",8.94999980927,0
+113,"N2"," B!3SIG    V=0-6                  ELOSS=   8.974  ","excitation",8.97399997711,0
+114,"N2"," A!1SIG    V=0-6                  ELOSS=   9.191  ","excitation",9.19099998474,0
+115,"N2"," W3DEL     V=11-19                ELOSS=   9.562  ","excitation",9.56200027466,0
+116,"N2"," W 1DEL    V=0-5                  ELOSS=   9.590  ","excitation",9.59000015259,0
+117,"N2"," A 1PI     V=4-15                 ELOSS=   9.665  ","excitation",9.66499996185,0
+118,"N2"," B!3SIG    V=7-18                 ELOSS=   9.933  ","excitation",9.9329996109,0
+119,"N2"," A!1SIG    V=7-19                 ELOSS=  10.174  ","excitation",10.1739997864,0
+120,"N2"," W 1DEL    V=6-18                 ELOSS=  10.536  ","excitation",10.5360002518,0
+121,"N2"," C 3PI     V=0-4                  ELOSS=  11.188  ","excitation",11.1879997253,0
+122,"N2"," E 3SIG                           ELOSS=  11.875  ","excitation",11.875,0
+123,"N2"," A!!1SIG   V=0-1                  ELOSS=  12.289  ","excitation",12.2889995575,0
+124,"N2"," B 1PI     V=0-6     F=0.1855     ELOSS=  12.781  ","excitation",12.7810001373,0
+125,"N2"," C!1SIG    V=0-3     F=0.1500     ELOSS=  13.000  ","excitation",13,0
+126,"N2"," G 3PI     V=0-3                  ELOSS=  13.001  ","excitation",13.0010004044,0
+127,"N2"," C3 1PI    V=0-3     F=0.1500     ELOSS=  13.076  ","excitation",13.0760002136,0
+128,"N2"," F 3PI     V=0-3                  ELOSS=  13.174  ","excitation",13.1739997864,0
+129,"N2"," B 1PI     V=7-14    F=0.0663     ELOSS=  13.338  ","excitation",13.3380002975,0
+130,"N2"," B!1SIG    V=0-10    F=0.0601     ELOSS=  13.385  ","excitation",13.3850002289,0
+131,"N2"," O3 1PI    V=0-3     F=0.0828     ELOSS=  13.628  ","excitation",13.6280002594,0
+132,"N2"," C!1SIG    V=4-6     F=0.1390     ELOSS=  14.090  ","excitation",14.0900001526,0
+133,"N2"," B!1SIG    V=11-24   F=0.2650     ELOSS=  14.232  ","excitation",14.232000351,0
+134,"N2"," E!1SIG              F=0.0108     ELOSS=  14.36   ","excitation",14.3599996567,0
+135,"N2"," E 1PI               F=0.0237     ELOSS=  14.45   ","excitation",14.4499998093,0
+136,"N2"," SINGLET LEVEL       F=0.0117     ELOSS=  14.839  ","excitation",14.8389997482,0
+137,"N2"," SUM HIGH SINGLETS   F=0.1152     ELOSS=  15.2    ","excitation",15.1999998093,0
+138,"N2"," NEUTRAL DISS ABOVE IONIS. ENERGY ELOSS=  15.6    ","excitation",15.6000003815,0
+139,"N2"," NEUTRAL DISS ABOVE IONIS. ENERGY ELOSS=  16.6    ","excitation",16.6000003815,0

@@ -1,0 +1,53 @@
+level,gas,state_name,type,energy_eV,n_collisions
+0,"Ar"," ELASTIC ANISOTROPIC       ARGON                  ","elastic",0,0
+1,"Ar"," IONISATION CHARGE STATE =1      ELOSS=   15.75961","ionisation",15.7596101761,0
+2,"Ar"," IONISATION CHARGE STATE =2      ELOSS=   43.38928","ionisation",43.3892784119,0
+3,"Ar"," IONISATION CHARGE STATE =3      ELOSS=   84.124  ","ionisation",84.1240005493,0
+4,"Ar"," IONISATION L3 SHELL             ELOSS=  248.4    ","ionisation",248.399993896,0
+5,"Ar"," IONISATION L2 SHELL             ELOSS=  250.6    ","ionisation",250.600006104,0
+6,"Ar"," IONISATION L1 SHELL             ELOSS=  326.3    ","ionisation",326.299987793,0
+7,"Ar"," ATTACHMENT                                       ","attachment",0,0
+8,"Ar"," EXC 1S5    J=2 METASTABLE         ELEVEL= 11.548 ","excitation",11.5480003357,0
+9,"Ar"," EXC 1S4    J=1 RESONANT           ELEVEL= 11.624 ","excitation",11.6239995956,0
+10,"Ar"," EXC 1S3    J=0 METASTABLE         ELEVEL= 11.723 ","excitation",11.7229995728,0
+11,"Ar"," EXC 1S2    J=1 RESONANT           ELEVEL= 11.828 ","excitation",11.8280000687,0
+12,"Ar"," EXC 2P10   J=1                    ELEVEL= 12.907 ","excitation",12.906999588,0
+13,"Ar"," EXC 2P9    J=3                    ELEVEL= 13.076 ","excitation",13.0760002136,0
+14,"Ar"," EXC 2P8    J=2                    ELEVEL= 13.095 ","excitation",13.095000267,0
+15,"Ar"," EXC 2P7    J=1                    ELEVEL= 13.153 ","excitation",13.1529998779,0
+16,"Ar"," EXC 2P6    J=2                    ELEVEL= 13.172 ","excitation",13.1719999313,0
+17,"Ar"," EXC 2P5    J=0                    ELEVEL= 13.273 ","excitation",13.2729997635,0
+18,"Ar"," EXC 2P4    J=1                    ELEVEL= 13.283 ","excitation",13.2829999924,0
+19,"Ar"," EXC 2P3    J=2                    ELEVEL= 13.302 ","excitation",13.3020000458,0
+20,"Ar"," EXC 2P2    J=1                    ELEVEL= 13.328 ","excitation",13.3280000687,0
+21,"Ar"," EXC 2P1    J=0                    ELEVEL= 13.480 ","excitation",13.4799995422,0
+22,"Ar"," EXC 3D6    J=0                    ELEVEL= 13.845 ","excitation",13.845000267,0
+23,"Ar"," EXC 3D5    J=1 RESONANT           ELEVEL= 13.864 ","excitation",13.8640003204,0
+24,"Ar"," EXC 3D3    J=2                    ELEVEL= 13.903 ","excitation",13.9029998779,0
+25,"Ar"," EXC 3D4!   J=4                    ELEVEL= 13.979 ","excitation",13.9790000916,0
+26,"Ar"," EXC 3D4    J=3                    ELEVEL= 14.013 ","excitation",14.0129995346,0
+27,"Ar"," EXC 3D1!!  J=2                    ELEVEL= 14.063 ","excitation",14.0629997253,0
+28,"Ar"," EXC 2S5    J=2                    ELEVEL= 14.068 ","excitation",14.0679998398,0
+29,"Ar"," EXC 2S4    J=1 RESONANT           ELEVEL= 14.090 ","excitation",14.0900001526,0
+30,"Ar"," EXC 3D1!   J=3                    ELEVEL= 14.099 ","excitation",14.0989999771,0
+31,"Ar"," EXC 3D2    J=1 RESONANT           ELEVEL= 14.153 ","excitation",14.1529998779,0
+32,"Ar"," EXC 3S1!!!!J=2                    ELEVEL= 14.214 ","excitation",14.2139997482,0
+33,"Ar"," EXC 3S1!!  J=2                    ELEVEL= 14.234 ","excitation",14.234000206,0
+34,"Ar"," EXC 3S1!!! J=3                    ELEVEL= 14.236 ","excitation",14.236000061,0
+35,"Ar"," EXC 2S3    J=0                    ELEVEL= 14.241 ","excitation",14.2410001755,0
+36,"Ar"," EXC 2S2    J=1 RESONANT           ELEVEL= 14.255 ","excitation",14.2550001144,0
+37,"Ar"," EXC 3S1!   J=1 RESONANT           ELEVEL= 14.304 ","excitation",14.3039999008,0
+38,"Ar"," EXC 4D5    J=1 RESONANT           ELEVEL= 14.711 ","excitation",14.7110004425,0
+39,"Ar"," EXC 3S4    J=1 RESONANT           ELEVEL= 14.848 ","excitation",14.8479995728,0
+40,"Ar"," EXC 4D2    J=1 RESONANT           ELEVEL= 14.859 ","excitation",14.859000206,0
+41,"Ar"," EXC 4S1!   J=1 RESONANT           ELEVEL= 15.004 ","excitation",15.0039997101,0
+42,"Ar"," EXC 3S2    J=1 RESONANT           ELEVEL= 15.022 ","excitation",15.0220003128,0
+43,"Ar"," EXC 5D5    J=1 RESONANT           ELEVEL= 15.118 ","excitation",15.1180000305,0
+44,"Ar"," EXC 4S4    J=1 RESONANT           ELEVEL= 15.186 ","excitation",15.1859998703,0
+45,"Ar"," EXC 5D2    J=1 RESONANT           ELEVEL= 15.190 ","excitation",15.1899995804,0
+46,"Ar"," EXC 6D5    J=1 RESONANT           ELEVEL= 15.308 ","excitation",15.3079996109,0
+47,"Ar"," EXC 5S1!   J=1 RESONANT           ELEVEL= 15.351 ","excitation",15.3509998322,0
+48,"Ar"," EXC 4S2    J=1 RESONANT           ELEVEL= 15.360 ","excitation",15.3599996567,0
+49,"Ar"," EXC 5S4    J=1 RESONANT           ELEVEL= 15.366 ","excitation",15.3660001755,0
+50,"Ar"," EXC 6D2    J=1 RESONANT           ELEVEL= 15.374 ","excitation",15.3739995956,0
+51,"Ar"," EXC HIGH   J=1 RESONANT           ELEVEL= 15.660 ","excitation",15.6599998474,0

@@ -1,0 +1,157 @@
+level,gas,state_name,type,energy_eV,n_collisions
+0,"CO2"," ELASTIC  ANISOTROPIC          CO2                ","elastic",0,0
+1,"CO2"," IONISATION        CO2+           ELOSS=  13.776  ","ionisation",13.7760000229,0
+2,"CO2"," IONISATION-EXC    CO2+(A2PIu)    ELOSS=  17.314  ","ionisation",17.313999176,0
+3,"CO2"," IONISATION-EXC    CO2+(B2SIG+u)  ELOSS=  18.077  ","ionisation",18.0769996643,0
+4,"CO2"," DISSOCIATIVE ION  O+             ELOSS=  19.07   ","ionisation",19.0699996948,0
+5,"CO2"," DISSOCIATIVE ION  CO+            ELOSS=  19.47   ","ionisation",19.4699993134,0
+6,"CO2"," DISSOCIATIVE ION  C+             ELOSS=  27.82   ","ionisation",27.8199996948,0
+7,"CO2"," DISSOCIATIVE ION  CO2++          ELOSS=  37.4    ","ionisation",37.4000015259,0
+8,"CO2"," DISSOCIATIVE ION  C++            ELOSS=  72.0    ","ionisation",72,0
+9,"CO2"," DISSOCIATIVE ION  O++            ELOSS=  74.0    ","ionisation",74,0
+10,"CO2"," IONISATION CARBON K-SHELL        ELOSS= 285.0    ","ionisation",285,0
+11,"CO2"," ATTACHMENT                                       ","attachment",0,0
+12,"CO2"," ROTATION  0-2                    ELOSS=  0.00029 ","inelastic",0.00029028,0
+13,"CO2"," ROTATION  2-0                    ELOSS= -0.00029 ","superelastic",-0.00029028,0
+14,"CO2"," ROTATION  2-4                    ELOSS=  0.00068 ","inelastic",0.00067732,0
+15,"CO2"," ROTATION  4-2                    ELOSS= -0.00068 ","superelastic",-0.00067732,0
+16,"CO2"," ROTATION  4-6                    ELOSS=  0.00106 ","inelastic",0.00106436,0
+17,"CO2"," ROTATION  6-4                    ELOSS= -0.00106 ","superelastic",-0.00106436,0
+18,"CO2"," ROTATION  6-8                    ELOSS=  0.00145 ","inelastic",0.0014514,0
+19,"CO2"," ROTATION  8-6                    ELOSS= -0.00145 ","superelastic",-0.0014514,0
+20,"CO2"," ROTATION  8-10                   ELOSS=  0.00184 ","inelastic",0.00183844,0
+21,"CO2"," ROTATION 10-8                    ELOSS= -0.00184 ","superelastic",-0.00183844,0
+22,"CO2"," ROTATION 10-12                   ELOSS=  0.00223 ","inelastic",0.00222548,0
+23,"CO2"," ROTATION 12-10                   ELOSS= -0.00223 ","superelastic",-0.00222548,0
+24,"CO2"," ROTATION 12-14                   ELOSS=  0.00261 ","inelastic",0.00261252,0
+25,"CO2"," ROTATION 14-12                   ELOSS= -0.00261 ","superelastic",-0.00261252,0
+26,"CO2"," ROTATION 14-16                   ELOSS=  0.00300 ","inelastic",0.00299956,0
+27,"CO2"," ROTATION 16-14                   ELOSS= -0.00300 ","superelastic",-0.00299956,0
+28,"CO2"," ROTATION 16-18                   ELOSS=  0.00339 ","inelastic",0.0033866,0
+29,"CO2"," ROTATION 18-16                   ELOSS= -0.00339 ","superelastic",-0.0033866,0
+30,"CO2"," ROTATION 18-20                   ELOSS=  0.00377 ","inelastic",0.00377364,0
+31,"CO2"," ROTATION 20-18                   ELOSS= -0.00377 ","superelastic",-0.00377364,0
+32,"CO2"," ROTATION 20-22                   ELOSS=  0.00416 ","inelastic",0.00416068,0
+33,"CO2"," ROTATION 22-20                   ELOSS= -0.00416 ","superelastic",-0.00416068,0
+34,"CO2"," ROTATION 22-24                   ELOSS=  0.00455 ","inelastic",0.00454772,0
+35,"CO2"," ROTATION 24-22                   ELOSS= -0.00455 ","superelastic",-0.00454772,0
+36,"CO2"," ROTATION 24-26                   ELOSS=  0.00493 ","inelastic",0.00493476,0
+37,"CO2"," ROTATION 26-24                   ELOSS= -0.00493 ","superelastic",-0.00493476,0
+38,"CO2"," ROTATION 26-28                   ELOSS=  0.00532 ","inelastic",0.0053218,0
+39,"CO2"," ROTATION 28-26                   ELOSS= -0.00532 ","superelastic",-0.0053218,0
+40,"CO2"," ROTATION 28-30                   ELOSS=  0.00571 ","inelastic",0.00570884,0
+41,"CO2"," ROTATION 30-28                   ELOSS= -0.00571 ","superelastic",-0.00570884,0
+42,"CO2"," ROTATION 30-32                   ELOSS=  0.00610 ","inelastic",0.00609588,0
+43,"CO2"," ROTATION 32-30                   ELOSS= -0.00610 ","superelastic",-0.00609588,0
+44,"CO2"," ROTATION 32-34                   ELOSS=  0.00648 ","inelastic",0.00648292,0
+45,"CO2"," ROTATION 34-32                   ELOSS= -0.00648 ","superelastic",-0.00648292,0
+46,"CO2"," ROTATION 34-36                   ELOSS=  0.00687 ","inelastic",0.00686996,0
+47,"CO2"," ROTATION 36-34                   ELOSS= -0.00687 ","superelastic",-0.00686996,0
+48,"CO2"," ROTATION 36-38                   ELOSS=  0.00726 ","inelastic",0.007257,0
+49,"CO2"," ROTATION 38-36                   ELOSS= -0.00726 ","superelastic",-0.007257,0
+50,"CO2"," ROTATION 38-40                   ELOSS=  0.00764 ","inelastic",0.00764404,0
+51,"CO2"," ROTATION 40-38                   ELOSS= -0.00764 ","superelastic",-0.00764404,0
+52,"CO2"," ROTATION 40-42                   ELOSS=  0.00803 ","inelastic",0.00803108,0
+53,"CO2"," ROTATION 42-40                   ELOSS= -0.00803 ","superelastic",-0.00803108,0
+54,"CO2"," ROTATION 42-44                   ELOSS=  0.00842 ","inelastic",0.00841812,0
+55,"CO2"," ROTATION 44-42                   ELOSS= -0.00842 ","superelastic",-0.00841812,0
+56,"CO2"," ROTATION 44-46                   ELOSS=  0.00881 ","inelastic",0.00880516,0
+57,"CO2"," ROTATION 46-44                   ELOSS= -0.00881 ","superelastic",-0.00880516,0
+58,"CO2"," ROTATION 46-48                   ELOSS=  0.00919 ","inelastic",0.0091922,0
+59,"CO2"," ROTATION 48-46                   ELOSS= -0.00919 ","superelastic",-0.0091922,0
+60,"CO2"," ROTATION 48-50                   ELOSS=  0.00958 ","inelastic",0.00957924,0
+61,"CO2"," ROTATION 50-48                   ELOSS= -0.00958 ","superelastic",-0.00957924,0
+62,"CO2"," ROTATION 50-52                   ELOSS=  0.00997 ","inelastic",0.00996628,0
+63,"CO2"," ROTATION 52-50                   ELOSS= -0.00997 ","superelastic",-0.00996628,0
+64,"CO2"," ROTATION 52-54                   ELOSS=  0.01035 ","inelastic",0.01035332,0
+65,"CO2"," ROTATION 54-52                   ELOSS= -0.01035 ","superelastic",-0.01035332,0
+66,"CO2"," ROTATION 54-56                   ELOSS=  0.01074 ","inelastic",0.01074036,0
+67,"CO2"," ROTATION 56-54                   ELOSS= -0.01074 ","superelastic",-0.01074036,0
+68,"CO2"," ROTATION 56-58                   ELOSS=  0.01113 ","inelastic",0.0111274,0
+69,"CO2"," ROTATION 58-56                   ELOSS= -0.01113 ","superelastic",-0.0111274,0
+70,"CO2"," ROTATION 58-60                   ELOSS=  0.01151 ","inelastic",0.01151444,0
+71,"CO2"," ROTATION 60-58                   ELOSS= -0.01151 ","superelastic",-0.01151444,0
+72,"CO2"," VIBRATION  (010)                 ELOSS= -0.08275 ","superelastic",-0.0827500000596,0
+73,"CO2"," VIBRATION (010)                  ELOSS=  0.08275 ","inelastic",0.0827500000596,0
+74,"CO2"," VIBRATION (020)                  ELOSS= -0.15937 ","superelastic",-0.159370005131,0
+75,"CO2"," VIBRATION (020)                  ELOSS=  0.15937 ","inelastic",0.159370005131,0
+76,"CO2"," VIBRATION (100)                  ELOSS= -0.17211 ","superelastic",-0.172110006213,0
+77,"CO2"," VIBRATION (100)                  ELOSS=  0.17211 ","inelastic",0.172110006213,0
+78,"CO2"," VIBRATION (030)+(110)            ELOSS= -0.251   ","superelastic",-0.250999987125,0
+79,"CO2"," VIBRATION (030)+(110)            ELOSS=  0.251   ","inelastic",0.250999987125,0
+80,"CO2"," VIBRATION (001)                  ELOSS= -0.29126 ","superelastic",-0.291260004044,0
+81,"CO2"," VIBRATION (001)                  ELOSS=  0.29126 ","inelastic",0.291260004044,0
+82,"CO2"," VIBRATION  POLYAD 3              ELOSS=  0.335   ","inelastic",0.335000008345,0
+83,"CO2"," VIBRATION (130)+(210)            ELOSS=  0.422   ","inelastic",0.42199999094,0
+84,"CO2"," VIBRATION  POLYAD 4              ELOSS=  0.505   ","inelastic",0.504999995232,0
+85,"CO2"," VIBRATION  POLYAD 5              ELOSS=  0.685   ","inelastic",0.685000002384,0
+86,"CO2"," VIBRATION  POLYAD 6              ELOSS=  0.825   ","inelastic",0.824999988079,0
+87,"CO2"," VIBRATION  POLYAD 7              ELOSS=  0.995   ","inelastic",0.995000004768,0
+88,"CO2"," VIBRATION  POLYAD 8              ELOSS=  1.160   ","inelastic",1.15999996662,0
+89,"CO2"," VIBRATION  POLYAD 9              ELOSS=  1.320   ","inelastic",1.32000005245,0
+90,"CO2"," VIBRATION  POLYAD HIGH SUM       ELOSS=  2.50    ","inelastic",2.5,0
+91,"CO2"," 1DEL DISSOC CO + O   F=.0000698  ELOSS=  6.50    ","inelastic",6.5,0
+92,"CO2"," 1DEL DISSOC CO + O   F=.0000630  ELOSS=  6.75    ","inelastic",6.75,0
+93,"CO2"," 1DEL DISSOC CO + O   F=.0000758  ELOSS=  7.00    ","inelastic",7,0
+94,"CO2"," 1DEL DISSOC CO + O   F=.0001638  ELOSS=  7.25    ","inelastic",7.25,0
+95,"CO2"," 1DEL DISSOC CO + O   F=.0003356  ELOSS=  7.50    ","inelastic",7.5,0
+96,"CO2"," 1DEL DISSOC CO + O   F=.0007378  ELOSS=  7.75    ","inelastic",7.75,0
+97,"CO2"," 1DEL DISSOC CO + O   F=.001145   ELOSS=  8.00    ","inelastic",8,0
+98,"CO2"," 1DEL DISSOC CO + O   F=.001409   ELOSS=  8.25    ","inelastic",8.25,0
+99,"CO2"," 1DEL DISSOC CO + O   F=.001481   ELOSS=  8.50    ","inelastic",8.5,0
+100,"CO2"," 1DEL DISSOC CO + O   F=.000859   ELOSS=  8.75    ","inelastic",8.75,0
+101,"CO2"," TRIPLET                          ELOSS=  8.89    ","inelastic",8.89000034332,0
+102,"CO2"," 1PI  DISSOC CO + O   F=.001687   ELOSS=  8.90    ","inelastic",8.89999961853,0
+103,"CO2"," 1PI  DISSOC CO + O   F=.002115   ELOSS=  9.15    ","inelastic",9.14999961853,0
+104,"CO2"," 1PI  DISSOC CO + O   F=.001920   ELOSS=  9.40    ","inelastic",9.39999961853,0
+105,"CO2"," 1PI  DISSOC CO + O   F=.001180   ELOSS=  9.65    ","inelastic",9.64999961853,0
+106,"CO2"," 1PI  DISSOC CO + O   F=.000683   ELOSS=  9.90    ","inelastic",9.89999961853,0
+107,"CO2"," 1PI  DISSOC CO + O   F=.000456   ELOSS= 10.15    ","inelastic",10.1499996185,0
+108,"CO2"," SOME RATHENAU BANDS  F=.004361   ELOSS= 10.7     ","inelastic",10.6999998093,0
+109,"CO2"," 1SIG! + 1SIG + C!    F=.1718     ELOSS= 11.048   ","inelastic",11.0480003357,0
+110,"CO2"," TRIPLETS                         ELOSS= 11.3     ","inelastic",11.3000001907,0
+111,"CO2"," 1PIu                 F=.06242    ELOSS= 11.385   ","inelastic",11.3850002289,0
+112,"CO2"," RYDBERG      DIPOLE  F=.01852    ELOSS= 11.543   ","inelastic",11.5430002213,0
+113,"CO2"," RYDBERG      DIPOLE  F=.01125    ELOSS= 11.608   ","inelastic",11.6079998016,0
+114,"CO2"," RYDBERG      DIPOLE  F=.01535    ELOSS= 11.683   ","inelastic",11.6829996109,0
+115,"CO2"," RYDBERG      DIPOLE  F=.01009    ELOSS= 11.758   ","inelastic",11.7580003738,0
+116,"CO2"," RYDBERG      DIPOLE  F=.01940    ELOSS= 11.826   ","inelastic",11.8260002136,0
+117,"CO2"," RYDBERG      DIPOLE  F=.03817    ELOSS= 11.971   ","inelastic",11.9709997177,0
+118,"CO2"," RYDBERG      DIPOLE  F=.05814    ELOSS= 12.142   ","inelastic",12.1420001984,0
+119,"CO2"," RYDBERG      DIPOLE  F=.04769    ELOSS= 12.301   ","inelastic",12.3009996414,0
+120,"CO2"," RYDBERG      DIPOLE  F=.09315    ELOSS= 12.469   ","inelastic",12.4689998627,0
+121,"CO2"," RYDBERG      DIPOLE  F=.06305    ELOSS= 12.627   ","inelastic",12.626999855,0
+122,"CO2"," CONTINUUM    DIPOLE  F=.02477    ELOSS= 12.75    ","inelastic",12.75,0
+123,"CO2"," RYDBERG      DIPOLE  F=.06231    ELOSS= 12.901   ","inelastic",12.9010000229,0
+124,"CO2"," SUM RYDBERGS DIPOLE  F=.06696    ELOSS= 13.01    ","inelastic",13.0100002289,0
+125,"CO2"," SUM RYDBERGS DIPOLE  F=.09451    ELOSS= 13.15    ","inelastic",13.1499996185,0
+126,"CO2"," SUM RYDBERGS DIPOLE  F=.04986    ELOSS= 13.28    ","inelastic",13.279999733,0
+127,"CO2"," SUM RYDBERGS DIPOLE  F=.09029    ELOSS= 13.39    ","inelastic",13.3900003433,0
+128,"CO2"," SUM RYDBERGS DIPOLE  F=.07431    ELOSS= 13.51    ","inelastic",13.5100002289,0
+129,"CO2"," SUM RYDBERGS DIPOLE  F=.15625    ELOSS= 13.68    ","inelastic",13.6800003052,0
+130,"CO2"," NEUTRAL DISS DIPOLE  F=.08084    ELOSS= 13.78    ","inelastic",13.779999733,0
+131,"CO2"," NEUTRAL DISS DIPOLE  F=.02662    ELOSS= 14.00    ","inelastic",14,0
+132,"CO2"," NEUTRAL DISS DIPOLE  F=.01062    ELOSS= 14.25    ","inelastic",14.25,0
+133,"CO2"," NEUTRAL DISS DIPOLE  F=.00644    ELOSS= 14.50    ","inelastic",14.5,0
+134,"CO2"," NEUTRAL DISS DIPOLE  F=.00484    ELOSS= 14.75    ","inelastic",14.75,0
+135,"CO2"," NEUTRAL DISS DIPOLE  F=.00880    ELOSS= 15.00    ","inelastic",15,0
+136,"CO2"," NEUTRAL DISS DIPOLE  F=.01522    ELOSS= 15.25    ","inelastic",15.25,0
+137,"CO2"," NEUTRAL DISS DIPOLE  F=.01683    ELOSS= 15.50    ","inelastic",15.5,0
+138,"CO2"," NEUTRAL DISS DIPOLE  F=.02135    ELOSS= 15.75    ","inelastic",15.75,0
+139,"CO2"," NEUTRAL DISS DIPOLE  F=.03232    ELOSS= 16.00    ","inelastic",16,0
+140,"CO2"," NEUTRAL DISS DIPOLE  F=.02534    ELOSS= 16.25    ","inelastic",16.25,0
+141,"CO2"," NEUTRAL DISS DIPOLE  F=.01433    ELOSS= 16.50    ","inelastic",16.5,0
+142,"CO2"," NEUTRAL DISS DIPOLE  F=.00965    ELOSS= 16.75    ","inelastic",16.75,0
+143,"CO2"," NEUTRAL DISS DIPOLE  F=.01481    ELOSS= 17.00    ","inelastic",17,0
+144,"CO2"," NEUTRAL DISS DIPOLE  F=.01148    ELOSS= 17.25    ","inelastic",17.25,0
+145,"CO2"," NEUTRAL DISS DIPOLE  F=.00885    ELOSS= 17.50    ","inelastic",17.5,0
+146,"CO2"," NEUTRAL DISS DIPOLE  F=.00931    ELOSS= 17.75    ","inelastic",17.75,0
+147,"CO2"," NEUTRAL DISS DIPOLE  F=.00666    ELOSS= 18.00    ","inelastic",18,0
+148,"CO2"," NEUTRAL DISS DIPOLE  F=.00443    ELOSS= 18.25    ","inelastic",18.25,0
+149,"CO2"," NEUTRAL DISS DIPOLE  F=.00371    ELOSS= 18.50    ","inelastic",18.5,0
+150,"CO2"," NEUTRAL DISS DIPOLE  F=.00344    ELOSS= 18.75    ","inelastic",18.75,0
+151,"CO2"," NEUTRAL DISS DIPOLE  F=.00357    ELOSS= 19.00    ","inelastic",19,0
+152,"CO2"," NEUTRAL DISS DIPOLE  F=.00530    ELOSS= 19.25    ","inelastic",19.25,0
+153,"CO2"," NEUTRAL DISS DIPOLE  F=.00621    ELOSS= 19.50    ","inelastic",19.5,0
+154,"CO2"," NEUTRAL DISS DIPOLE  F=.00619    ELOSS= 19.75    ","inelastic",19.75,0
+155,"CO2"," SUM OF HIGH TRIPLETS             ELOSS= 25.00    ","inelastic",25,0

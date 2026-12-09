@@ -1,0 +1,63 @@
+# Pure argon: Stankov et al., PSST 31 (2022) 125002, reactions 289-409, plus the resolved J=1
+# levels 410-434 (Ballou, Lin & Fajen 1973). Base of every Ar mixture model (see
+# models/ArCF4/v1/build_reactions.py) and reference for the validation workbook.
+
+name = "Ar/stankov2022"
+description = "Pure Ar cascade of Stankov et al. (2022) with the resolved J=1 3d/2s levels."
+reactions = ["reactions.csv"]
+spectroscopy = "spectroscopy.csv"
+
+[mixture]
+base = "Ar"
+
+[defaults]
+gap_mm = 1.0
+temperature_K = 300.0
+
+[[populations]]
+name = "Ar"
+gas = "Ar"
+rule = "argon"
+
+[channels.Ar_2p_1s]
+label = "Ar 2p -> 1s lines (667-1149 nm)"
+sources = ["Ar_2p*"]
+
+[channels.Ar_J1_2p]
+label = "Ar 3d5/2s4/3d2/2s2/3s1' -> 2p lines (1047-2099 nm)"
+sources = ["Ar_3d5", "Ar_2s4", "Ar_3d2", "Ar_2s2", "Ar_3s1'"]
+
+[channels.Ar_resonance]
+label = "Ar 1s2/1s4 -> ground resonance lines (104.8, 106.7 nm)"
+sources = ["Ar_1s2", "Ar_1s4"]
+
+[channels.Ar2_first_continuum]
+label = "Ar2* first continuum"
+bands = ["*_first_continuum"]
+
+[channels.Ar2_second_continuum]
+label = "Ar2* second continuum"
+bands = ["*_second_continuum"]
+
+[channels.Ar_hl]
+label = "Ar hl emissions, no single wavelength"
+sources = ["Ar_hl"]
+
+[windows."VUV_100-200nm"]
+min_nm = 100
+max_nm = 200
+
+[windows."VIS_400-800nm"]
+min_nm = 400
+max_nm = 800
+
+[windows."NIR_800-1200nm"]
+min_nm = 800
+max_nm = 1200
+
+[shapes]
+atomic_line = { sigma_nm = 2.5 }
+singlet_first_continuum = { centre_nm = 110.0, fwhm_nm = 10.0 }
+triplet_first_continuum = { centre_nm = 110.0, fwhm_nm = 10.0 }
+singlet_second_continuum = { centre_nm = 128.0, fwhm_nm = 10.0 }
+triplet_second_continuum = { centre_nm = 128.0, fwhm_nm = 10.0 }

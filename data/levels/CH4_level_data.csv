@@ -1,0 +1,47 @@
+level,gas,state_name,type,energy_eV,n_collisions
+0,"CH4"," ELASTIC   ANISOTROPIC      METHANE               ","elastic",0,0
+1,"CH4"," IONISATION   CH4 +                ELOSS= 12.65   ","ionisation",12.6499996185,0
+2,"CH4"," IONISATION   CH3 +                ELOSS= 14.25   ","ionisation",14.25,0
+3,"CH4"," IONISATION   CH2 +                ELOSS= 15.2    ","ionisation",15.1999998093,0
+4,"CH4"," IONISATION   H   +                ELOSS= 22.2    ","ionisation",22.2000007629,0
+5,"CH4"," IONISATION   CH  +                ELOSS= 23.5    ","ionisation",23.5,0
+6,"CH4"," IONISATION   C   +                ELOSS= 25.2    ","ionisation",25.2000007629,0
+7,"CH4"," IONISATION     2(+)               ELOSS= 27.0    ","ionisation",27,0
+8,"CH4"," IONISATION   H2  +                ELOSS= 27.9    ","ionisation",27.8999996185,0
+9,"CH4"," IONISATION CARBON K-SHELL         ELOSS=285.0    ","ionisation",285,0
+10,"CH4"," ATTACHMENT            CH2-                       ","attachment",0,0
+11,"CH4"," ATTACHMENT DEATTACHMENT  H- SCALED BY 0.02       ","attachment",0,0
+12,"CH4"," VIBRATION V4 SUPERELASTIC         ELOSS=-0.162513","superelastic",-0.162513494492,0
+13,"CH4"," VIBRATION V4                      ELOSS= 0.162513","inelastic",0.162513494492,0
+14,"CH4"," VIBRATION V2 SUPERELASTIC         ELOSS=-0.190109","superelastic",-0.190108701587,0
+15,"CH4"," VIBRATION V2                      ELOSS= 0.190109","inelastic",0.190108701587,0
+16,"CH4"," VIBRATION V1                      ELOSS= 0.361597","inelastic",0.361597388983,0
+17,"CH4"," VIBRATION V3                      ELOSS= 0.374369","inelastic",0.374368995428,0
+18,"CH4"," VIBRATION  HARMONICS NV1+NV3      ELOSS=  0.544  ","inelastic",0.544000029564,0
+19,"CH4"," VIBRATION  HARMONICS NV2+NV3      ELOSS=  0.736  ","inelastic",0.736000001431,0
+20,"CH4"," EXCITATION TRIPLET  DISSOCIATION  ELOSS=  7.5    ","excitation",7.5,0
+21,"CH4"," ATTACHMENT - DEATTACHMENT         ELOSS=  7.8    ","inelastic",7.80000019073,0
+22,"CH4"," EXCITATION TRIPLET  DISSOCIATION  ELOSS=  8.5    ","excitation",8.5,0
+23,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS=  8.75   ","excitation",8.75,0
+24,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS=  9.25   ","excitation",9.25,0
+25,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS=  9.75   ","excitation",9.75,0
+26,"CH4"," EXCITATION TRIPLET  DISSOCIATION  ELOSS= 10.0    ","excitation",10,0
+27,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 10.25   ","excitation",10.25,0
+28,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 10.75   ","excitation",10.75,0
+29,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 11.25   ","excitation",11.25,0
+30,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 11.75   ","excitation",11.75,0
+31,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 12.25   ","excitation",12.25,0
+32,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 12.75   ","excitation",12.75,0
+33,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 13.25   ","excitation",13.25,0
+34,"CH4"," EXCITATION A2D TO GROUND STATE.   ELOSS= 13.4    ","excitation",13.3999996185,0
+35,"CH4"," EXCITATION B2PI TO GROUND STATE   ELOSS= 13.7    ","excitation",13.6999998093,0
+36,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 13.75   ","excitation",13.75,0
+37,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 14.25   ","excitation",14.25,0
+38,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 14.75   ","excitation",14.75,0
+39,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 15.25   ","excitation",15.25,0
+40,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 15.75   ","excitation",15.75,0
+41,"CH4"," EXC. OF POSITIVE ION LEVELS       ELOSS= 16.0    ","excitation",16,0
+42,"CH4"," EXCITATION  H(ALPHA)              ELOSS= 16.14   ","excitation",16.1399993896,0
+43,"CH4"," EXCITATION  H(BETA)               ELOSS= 16.8    ","excitation",16.7999992371,0
+44,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 20.25   ","excitation",20.5,0
+45,"CH4"," EXCITATION SINGLET  DISSOCIATION  ELOSS= 22.0    ","excitation",22,0

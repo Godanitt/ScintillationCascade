@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.mplconfig/
+.vscode/
+*:Zone.Identifier
+output/predictions/*/*/custom/

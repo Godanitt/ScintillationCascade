@@ -1,0 +1,54 @@
+level,gas,state_name,type,energy_eV,n_collisions
+0,"He"," ELASTIC  ANISOTROPIC            HELIUM 4         ","elastic",0,0
+1,"He"," IONISATION CHARGE STATE=1         ELOSS= 24.58739","ionisation",24.5873908997,0
+2,"He"," IONISATION CHARGE STATE=2         ELOSS= 79.00515","ionisation",79.0051498413,0
+3,"He"," ATTACHMENT                                       ","attachment",0,0
+4,"He"," EXC  23S J=1    METASTABLE        ELOSS= 19.81961","excitation",19.8196105957,0
+5,"He"," EXC  21S J=0    METASTABLE        ELOSS= 20.61577","excitation",20.61577034,0
+6,"He"," EXC  23P J=2,1,0                  ELOSS= 20.96409","excitation",20.9640903473,0
+7,"He"," EXC  21P J=1    RESONANT          ELOSS= 21.21802","excitation",21.2180194855,0
+8,"He"," EXC  33S J=1                      ELOSS= 22.71847","excitation",22.7184696198,0
+9,"He"," EXC  31S J=0                      ELOSS= 22.92032","excitation",22.9203205109,0
+10,"He"," EXC  33P J=2,1,0                  ELOSS= 23.00707","excitation",23.0070705414,0
+11,"He"," EXC  33D J=3,2,1                  ELOSS= 23.07365","excitation",23.0736503601,0
+12,"He"," EXC  31D J=2                      ELOSS= 23.07407","excitation",23.0740699768,0
+13,"He"," EXC  31P J=1    RESONANT          ELOSS= 23.08702","excitation",23.087020874,0
+14,"He"," EXC  43S J=1                      ELOSS= 23.59396","excitation",23.5939598083,0
+15,"He"," EXC  41S J=0                      ELOSS= 23.67357","excitation",23.6735706329,0
+16,"He"," EXC  43P J=2,1,0                  ELOSS= 23.70789","excitation",23.7078895569,0
+17,"He"," EXC  43D J=3,2,1                  ELOSS= 23.73609","excitation",23.7360897064,0
+18,"He"," EXC  41D J=2                      ELOSS= 23.73633","excitation",23.7363300323,0
+19,"He"," EXC  43F J=3,4,2                  ELOSS= 23.73701","excitation",23.7370090485,0
+20,"He"," EXC  41F J=3                      ELOSS= 23.73701","excitation",23.7370090485,0
+21,"He"," EXC  41P J=1    RESONANT          ELOSS= 23.74207","excitation",23.7420692444,0
+22,"He"," EXC  53S J=1                      ELOSS= 23.97197","excitation",23.9719696045,0
+23,"He"," EXC  51S J=0                      ELOSS= 24.01121","excitation",24.0112094879,0
+24,"He"," EXC  53P J=2,1,0                  ELOSS= 24.02822","excitation",24.028219223,0
+25,"He"," EXC  53D J=3,2,1                  ELOSS= 24.04266","excitation",24.0426597595,0
+26,"He"," EXC  51D J=2                      ELOSS= 24.04280","excitation",24.0428009033,0
+27,"He"," EXC  53F J=3,4,2                  ELOSS= 24.04315","excitation",24.0431499481,0
+28,"He"," EXC  513 J=3                      ELOSS= 24.04315","excitation",24.0431499481,0
+29,"He"," EXC  51P J=1    RESONANT          ELOSS= 24.04580","excitation",24.0457992554,0
+30,"He"," EXC  63S J=1                      ELOSS= 24.16900","excitation",24.1690006256,0
+31,"He"," EXC  61S J=0                      ELOSS= 24.19116","excitation",24.191160202,0
+32,"He"," EXC  63P J=2,1,0                  ELOSS= 24.20081","excitation",24.2008094788,0
+33,"He"," EXC  63D J=3,2,1                  ELOSS= 24.20916","excitation",24.2091598511,0
+34,"He"," EXC  61D J=2                      ELOSS= 24.20925","excitation",24.2092494965,0
+35,"He"," EXC  61P J=1    RESONANT          ELOSS= 24.21100","excitation",24.2110004425,0
+36,"He"," EXC  73S J=1                      ELOSS= 24.28456","excitation",24.2845592499,0
+37,"He"," EXC  71S J=0                      ELOSS= 24.29828","excitation",24.2982807159,0
+38,"He"," EXC  73P J=2,1,0                  ELOSS= 24.30429","excitation",24.3042907715,0
+39,"He"," EXC  73D J=3,2,1                  ELOSS= 24.30954","excitation",24.3095397949,0
+40,"He"," EXC  71D J=2                      ELOSS= 24.30960","excitation",24.3096008301,0
+41,"He"," EXC  71P J=1    RESONANT          ELOSS= 24.31071","excitation",24.310710907,0
+42,"He"," EXC  N3S SUM HIGH                 ELOSS= 24.35810","excitation",24.3581008911,0
+43,"He"," EXC  N1S SUM HIGH                 ELOSS= 24.36718","excitation",24.3671798706,0
+44,"He"," EXC  N3P SUM HIGH                 ELOSS= 24.37116","excitation",24.3711605072,0
+45,"He"," EXC  N3D SUM HIGH                 ELOSS= 24.37468","excitation",24.3746795654,0
+46,"He"," EXC  N1D SUM HIGH                 ELOSS= 24.37472","excitation",24.3747196198,0
+47,"He"," EXC  81P J=1    RESONANT          ELOSS= 24.37547","excitation",24.3754692078,0
+48,"He"," EXC  91P J=1    RESONANT          ELOSS= 24.41989","excitation",24.4198894501,0
+49,"He"," EXC 101P J=1    RESONANT          ELOSS= 24.45168","excitation",24.4516792297,0
+50,"He"," EXC 111P J=1    RESONANT          ELOSS= 24.47518","excitation",24.4751796722,0
+51,"He"," EXC 121P J=1    RESONANT          ELOSS= 24.49308","excitation",24.4930801392,0
+52,"He"," EXC  N1P SUM HI RESONANT          ELOSS= 24.50708","excitation",24.5070800781,0

@@ -1,0 +1,18 @@
+channel,window,condition_key,condition,source,file,x,raw_yield,raw_sigma,scale,yield,sigma
+visible,VIS_400-800nm,gem_1bar,"GEM, 1 bar","Fraga, GEM 1 bar",secondary/secondary_comparison_01.csv,5.0,0.38287151,0.11515380887765425,1.0,0.38287151,0.11515380887765425
+visible,VIS_400-800nm,gem_1bar,"GEM, 1 bar","Fraga, GEM 1 bar",secondary/secondary_comparison_01.csv,10.0,0.38966203,0.1103105398012753,1.0,0.38966203,0.1103105398012753
+visible,VIS_400-800nm,gem_1bar,"GEM, 1 bar","Fraga, GEM 1 bar",secondary/secondary_comparison_01.csv,67.0,0.2802068,0.06028075287069421,1.0,0.2802068,0.06028075287069421
+visible,VIS_400-800nm,gem_1bar,"GEM, 1 bar","Fraga, GEM 1 bar",secondary/secondary_comparison_01.csv,100.0,0.09335376,0.02004987990487861,1.0,0.09335376,0.02004987990487861
+visible,VIS_400-800nm,thgem_1bar,"THGEM, 1 bar","Brunbauer, THGEM 1 bar",secondary/secondary_comparison_02.csv,20.0,0.3542035420581855,0.07607389619126878,3.9494546220410993,1.3989108163250297,0.30045040092928127
+visible,VIS_400-800nm,thgem_1bar,"THGEM, 1 bar","Brunbauer, THGEM 1 bar",secondary/secondary_comparison_02.csv,100.0,0.09335376,0.02004987990487861,3.9494546220410993,0.36869643891691545,0.07918609086169177
+visible,VIS_400-800nm,thgem_50mbar,"THGEM, 0.05 bar","Brunbauer, THGEM 0.05 bar",secondary/secondary_comparison_03.csv,20.0,0.1057123306627957,0.022704169293163653,3.9494546220410993,0.4175060529429155,0.08966908635448878
+visible,VIS_400-800nm,thgem_50mbar,"THGEM, 0.05 bar","Brunbauer, THGEM 0.05 bar",secondary/secondary_comparison_03.csv,100.0,0.04372129913229157,0.010930324783072893,3.9494546220410993,0.17267528693967046,0.043168821734917616
+uv,UV_200-400nm,gem_1bar,"GEM, 1 bar","ArCF4 UV, GEM 1 bar",secondary/secondary_comparison_07.csv,100.0,0.03942121448304051,0.01,1.0,0.03942121448304051,0.01
+uv,UV_200-400nm,gem_1bar,"GEM, 1 bar","ArCF4 UV, GEM 1 bar",secondary/secondary_comparison_07.csv,67.0,0.044033601820777875,0.01125,1.0,0.044033601820777875,0.01125
+uv,UV_200-400nm,gem_1bar,"GEM, 1 bar","ArCF4 UV, GEM 1 bar",secondary/secondary_comparison_07.csv,10.0,0.08455236611728804,0.02125,1.0,0.08455236611728804,0.02125
+uv,UV_200-400nm,gem_1bar,"GEM, 1 bar","ArCF4 UV, GEM 1 bar",secondary/secondary_comparison_07.csv,5.0,0.06737771706391489,0.017,1.0,0.06737771706391489,0.017
+ir,IR_lines,gem_1bar,"GEM, 1 bar","Fraga, GEM 1 bar",secondary/secondary_comparison_09.csv,5.0,0.07234063303584773,0.008575402636671167,1.0,0.07234063303584773,0.008575402636671167
+ir,IR_lines,gem_1bar,"GEM, 1 bar","Fraga, GEM 1 bar",secondary/secondary_comparison_09.csv,10.0,0.031446182518809714,0.004011525264426266,1.0,0.031446182518809714,0.004011525264426266
+ir,IR_lines,gem_1bar,"GEM, 1 bar","Fraga, GEM 1 bar",secondary/secondary_comparison_09.csv,67.0,0.005720854672943664,0.0008514733825803305,1.0,0.005720854672943664,0.0008514733825803305
+ir,IR_lines,thgem_1bar,"THGEM, 1 bar","Brunbauer, THGEM 1 bar",secondary/secondary_comparison_10.csv,20.0,0.02001718670896273,0.0026051334515585687,3.9494546220410993,0.07905697056797252,0.010288856351291871
+ir,IR_lines,thgem_50mbar,"THGEM, 0.05 bar","Brunbauer, THGEM 0.05 bar",secondary/secondary_comparison_11.csv,20.0,0.09439221626852021,0.013387150189988683,3.9494546220410993,0.3727977748264102,0.05287194219380919
